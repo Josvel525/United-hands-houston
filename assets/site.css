@@ -479,3 +479,13 @@ h1 em, h2 em { color: var(--royal); }
   .page-get-involved .intro-band .kicker::after { content: "United Hands of Houston"; font: 17pt var(--serif); letter-spacing: 0; text-transform: none; }
   .involvement-option { break-inside: avoid; }
 }
+
+/* Keep the full donation image visible instead of cropping its top and bottom. */
+.page-donate .shelter-image {
+  aspect-ratio: auto;
+}
+
+.page-donate .shelter-image img {
+  height: auto;
+  object-fit: contain;
+}
